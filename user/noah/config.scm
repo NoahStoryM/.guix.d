@@ -235,6 +235,9 @@
       "font-sarasa-gothic"
       "unicode-emoji"
 
+      ;; --- 3D Graphics ---
+      "blender"
+
       ;; --- CLI Utilities ---
       "libvterm"
       "libnotify"                       ; `notify-send' command
